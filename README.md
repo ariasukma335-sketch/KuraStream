@@ -1,0 +1,2 @@
+# KuraStream
+Aplikasi Anime KuraStream 
